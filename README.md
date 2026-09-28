@@ -13,7 +13,7 @@
 - **Contribution:** Developed the MCP server and submitted its integration via JSON configuration.   
 - **Details:** Designed use cases and implemented both the MCP server and backend API endpoints in **C#** and configured OAuth-based authentication.
 - **Ownership:** Maintaining and enhancing the server as part of my professional role.
-- **Impact:** The server will be published in the AI Foundry and made accessible to any Foundry user.  
+- **Impact:** The server is published in Azure AI Foundry and integrated as a Copilot Cowork connector.  
 - 🔗 **PR:** https://github.com/Azure/MCP/pull/160
 
 ---
@@ -51,6 +51,7 @@
   <img src="https://miro.medium.com/v2/resize:fit:1400/1*R4rp6cD1TEYjuXi2CMxmgw.png" height="80" />
   <img src="https://www.searchyour.ai/archivos/azure-ai-foundry-logo.jpg" height="80" />
   <img src="https://media.licdn.com/dms/image/v2/D5610AQEXD_IaFLZ-Zg/image-shrink_800/B56ZpfZ6MVIsAc-/0/1762537219474?e=2147483647&v=beta&t=uUEejHWJukBR5qwTvSmzjAf381RNTT_Z5yH_45Ojpcc" height="80" />
+  <img src="https://media.licdn.com/dms/image/v2/D4E12AQEI2bx9N_4wCw/article-cover_image-shrink_720_1280/B4EZ127BqvGkAI-/0/1775816678753?e=2147483647&v=beta&t=Cvc7bYh-YKLoZEisJk1aD-h_JfJyR08S4MQ1XAFj9mM" height="80" />
 </p>
 
 ### 🛠️ Workflow Automation & Prototyping
