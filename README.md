@@ -57,7 +57,7 @@
 
 ### 🛠️ Workflow Automation & Prototyping
 <p align="center">
-  <img src="https://n8n.io/brandguidelines/dont/vertical-align.png" height="80" />
+  <img src="https://www.accuratereviews.com/wp-content/uploads/2026/08/vertical-align.png" height="80" />
   <img src="https://lovable.dev/img/logo/lovable-logo-bg-light.png" height="80" />
 </p>
 
