@@ -14,7 +14,8 @@
 - **Details:** Designed use cases and implemented both the MCP server and backend API endpoints in **C#** and configured OAuth-based authentication.
 - **Ownership:** Maintaining and enhancing the server as part of my professional role.
 - **Impact:** The server is published in Azure AI Foundry and integrated as a Copilot Cowork connector.  
-- 🔗 **PR:** https://github.com/Azure/MCP/pull/160
+- 🔗 **PR #1:** https://github.com/Azure/MCP/pull/160
+- 🔗 **PR #2:** https://github.com/Azure/MCP/pull/262
 
 ---
 
